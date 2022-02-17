@@ -1,6 +1,6 @@
 Publish a new version is quite easy: 
 
-1. Edit the variable `__version__` variable in `campbot.__init__.py` with the new version number
+1. Edit the `__version__` variable in `campbot.version.py` with the new version number
 2. Commit the change directly on master
 3. Create a [new release](https://github.com/c2corg/CampBot/releases/new) on github. **Use the version number as release name!**
 
